@@ -1,0 +1,28 @@
+/* Brand tokens: Figma collection "Brand - Sunrise Power" */
+:root {
+  --color-primary: #c2410c;
+  --color-primary-contrast: #fff;
+  --color-secondary: #ffedd5;
+  --color-accent: #f59f00;
+  --color-bg: #fffbf5;
+  --color-surface: #fff;
+  --color-text: #2b1a10;
+  --color-text-muted: #6b4f3f;
+  --color-border: #f1dfcb;
+  --color-footer-bg: #2b1a10;
+  --color-footer-text: #ffedd5;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-button: 999px;
+
+  --font-heading: 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+
+  --brand-logo: url('/styles/brands/assets/sunrise-power-logo.svg');
+}
+
+/* Self-host the fonts (head.html is shared by every site, so fonts live here) */
+@font-face { font-family: Nunito; font-weight: 400; font-display: swap; src: url('/fonts/nunito-400.woff2') format('woff2'); }
+@font-face { font-family: Nunito; font-weight: 700; font-display: swap; src: url('/fonts/nunito-700.woff2') format('woff2'); }

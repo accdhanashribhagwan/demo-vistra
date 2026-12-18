@@ -10,6 +10,9 @@
  * governing permissions and limitations under the License.
  */
 
+@import url("tokens.css");
+@import url("brand-components.css");
+
 :root {
   /* colors */
   --background-color: white;

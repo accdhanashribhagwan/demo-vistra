@@ -1,0 +1,21 @@
+/* Shared component styling. Uses tokens only: no brand names, no hex values. */
+body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
+h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--color-text); }
+
+a.button, button.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+  padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-button);
+  font-family: var(--font-body); font-weight: 700; text-decoration: none;
+  background: var(--color-primary); color: var(--color-primary-contrast);
+  border: 2px solid var(--color-primary);
+}
+a.button.secondary { background: transparent; color: var(--color-primary); }
+
+header nav .nav-brand a {
+  display: block; width: 200px; height: 40px; overflow: hidden;
+  white-space: nowrap; text-indent: -9999px;        /* keeps the link text for screen readers */
+  background: var(--brand-logo) no-repeat left center / contain;
+}
+header { background: var(--color-surface); border-bottom: 1px solid var(--color-border); }
+footer { background: var(--color-footer-bg); color: var(--color-footer-text); }
+footer a { color: var(--color-footer-text); }

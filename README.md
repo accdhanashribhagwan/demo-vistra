@@ -32,3 +32,10 @@ npm run lint
 1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
 1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
 1. Open the `demo-vistra` directory in your favorite IDE and start coding :)
+
+## Multi-brand repoless setup
+- Brand is chosen per site by the `brand` metadata (DA `/metadata` sheet, `/**`). See content/metadata-sheet*.csv.
+- `scripts/brand.js` loads `styles/brands/<brand>.css` before the page appears; optional `theme-sheet` metadata
+  (e.g. `/theme.json`, columns `token,value`) overrides tokens per site without code changes.
+- Sites are created with `tools/onboard-sites.sh` (Config Service, one shared code repo). Sample pages: content/home-*.html.
+- Fonts (Nunito, Space Grotesk, IBM Plex Sans) must be added as woff2 under /fonts; until then system fallbacks render.
